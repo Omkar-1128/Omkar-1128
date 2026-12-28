@@ -69,10 +69,10 @@ const omkar = {
 <img src="./assets/stats/streak-stats.svg" width="410" alt="Contribution streak for Omkar-1128">
 </p>
 <p align="center">
-<img src="./assets/stats/top-languages.svg" width="600" alt="Most used languages in Omkar-1128's public repositories">
+<img src="./assets/stats/top-languages.svg" width="480" alt="Most used languages in Omkar-1128's public repositories">
 </p>
 <p align="center">
-<img src="./assets/stats/activity-graph.svg" width="100%" alt="Contribution activity for the last 90 days">
+<img src="./assets/stats/activity-graph.svg" width="600" alt="Contribution activity for the last 90 days">
 </p>
 
 ## Connect with me
